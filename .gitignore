@@ -1,0 +1,6 @@
+.venv/
+models/*.onnx
+models/*.onnx.json
+audio/
+__pycache__/
+kurs/
